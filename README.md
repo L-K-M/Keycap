@@ -1,8 +1,9 @@
 # Keycap
 
-Global hotkeys for macOS apps: Carbon registration, key-combo model, display strings and the shortcut recorder, shared by the L-K-M apps.
+> [!IMPORTANT]
+> LLM disclosure: This codebase was written with substantial help from large language models: AI coding agents working from the [`AGENTS.md`](AGENTS.md) brief in this repo.
 
-Released into the public domain; see `LICENSE`.
+Global hotkeys for macOS apps: Carbon registration, key-combo model, display strings and the shortcut recorder, shared by the L-K-M apps.
 
 ## Consumers
 
@@ -183,3 +184,8 @@ Vervellum:
 - Registration keeps Vervellum's two `CarbonHotkey` instances (identifiers 1
   and 2) and its `UserDefaults` JSON; only the macOS app links Keycap, and the
   Linux build is unchanged.
+
+## License
+
+Keycap's own code is released under the [Unlicense](LICENSE). The package has no
+dependencies and bundles no third-party code, so it ships no third-party notices.
